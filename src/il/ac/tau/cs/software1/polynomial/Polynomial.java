@@ -118,7 +118,11 @@ public class Polynomial {
 	 */
 	public double computePolynomial(double x) {
 		// TODO (Question 4): implement
-		return 0.0;
+		double sum = 0.0;
+		for (int i=0; i<this.coefficients.length; i++){
+			sum += this.coefficients[i] * Math.pow(x,i);
+		}
+		return sum;
 	}
 
 	/*
