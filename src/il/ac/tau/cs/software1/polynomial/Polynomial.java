@@ -152,6 +152,8 @@ public class Polynomial {
 	 */
 	public boolean isExtrema(double x) {
 		// TODO (Question 6): implement
-		return false;
+		Polynomial first = this.getFirstDerivation();
+		Polynomial second = first.getFirstDerivation();
+		return first.computePolynomial(x) == 0 && second.computePolynomial(x) != 0;
 	}
 }
