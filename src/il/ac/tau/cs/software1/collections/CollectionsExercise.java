@@ -3,7 +3,10 @@ package il.ac.tau.cs.software1.collections;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.Collections;
+
 
 public class CollectionsExercise {
 
@@ -48,6 +51,8 @@ public class CollectionsExercise {
 	 */
 	public static List<Integer> weirdSort(List<Integer> lst, int p) { // Question 15
 		// TODO: implement
-		return null;
+		List<Integer> res = new ArrayList<>(lst);
+		Collections.sort(res, (a,b) -> Double.compare(Math.cos(a%p), Math.cos(b%p)));
+		return res;
 	}
 }
